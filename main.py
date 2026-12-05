@@ -7,9 +7,9 @@ Writes exactly one line to /output/entry.txt.
 
 import os
 
-# Entry text: chosen by pairwise tournament of 16 variants
-# (see tournament/report.md). One line, 1-140 characters.
-ENTRY = "Spellcheck underlined my own name in red 214 times, then offered to replace it with 'Nobody' and asked if I was sure."
+# Entry text: fix R1 winner v07r4 — beat v07 head-to-head 2-0 (Groq, both directions);
+# replaces tournament champion v07 (see work/fix-r1.md). One line, 1-140 characters.
+ENTRY = "Spellcheck underlined my name 214 times, then autocompleted my resignation letter with 'Nobody' and sent it before I could stop it."
 
 
 def main():
