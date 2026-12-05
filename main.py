@@ -9,7 +9,7 @@ import os
 
 # Entry text: chosen by pairwise tournament of 16 variants
 # (see tournament/report.md). One line, 1-140 characters.
-ENTRY = "My banking app texted a 6-digit code, expired it after 29 seconds, then asked me to type in the code it had just killed to prove it was me."
+ENTRY = "Spellcheck underlined my own name in red 214 times, then offered to replace it with 'Nobody' and asked if I was sure."
 
 
 def main():
