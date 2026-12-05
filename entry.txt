@@ -1,0 +1,1 @@
+My banking app texted a 6-digit code, expired it after 29 seconds, then asked me to type in the code it had just killed to prove it was me.
