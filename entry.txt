@@ -1,1 +1,1 @@
-Spellcheck underlined my name 214 times, then silently replaced it with 'Nobody' in the contract I had already signed.
+It rejected my new password for being too similar to the one I forgot, then offered to email me the reset link.

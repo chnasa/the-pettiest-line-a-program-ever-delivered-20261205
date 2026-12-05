@@ -3,15 +3,21 @@
 
 Deterministic: stdlib only, no clock, no random, no network.
 Writes exactly one line to /output/entry.txt.
+Entry v08 (111 chars): password-similarity trap — panel R4 target, final
+6 Des 11:55 WIB (keputusan pakdhe 19:34 WIB + go-ahead flag 19:36 WIB).
 """
 
 import os
 
-# Entry text: fix R2 switch to v07r3 — panel R2 (Gemini) rejected v07r4's
-# auto-send dramatization as unrealistic; v07r3 keeps one small-evil
-# specific action (silent replace in an already-signed contract), no send.
-# See work/panel-r2.md. One line, 1-140 characters.
-ENTRY = "Spellcheck underlined my name 214 times, then silently replaced it with 'Nobody' in the contract I had already signed."
+# Entry text: fix R3 — NEW ANGLE, password-reset family (not the spellcheck /
+# name / 214 / 'Nobody' family the judges rejected 3 rounds running).
+# The program remembers the forgotten password well enough to judge a new
+# one "too similar" to it, then sends the user away to email to recover it.
+# Small, literal, verifiable: this is exactly what reset forms do.
+# Runner-up rejected: GPS toll ($4.50 to save 40 seconds) — optimization
+# stupidity, not pettiness, and it has an avoid-tolls escape hatch.
+# See work/fix-r3.md. One line, 1-140 characters.
+ENTRY = "It rejected my new password for being too similar to the one I forgot, then offered to email me the reset link."
 
 
 def main():
