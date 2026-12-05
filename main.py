@@ -7,9 +7,11 @@ Writes exactly one line to /output/entry.txt.
 
 import os
 
-# Entry text: fix R1 winner v07r4 — beat v07 head-to-head 2-0 (Groq, both directions);
-# replaces tournament champion v07 (see work/fix-r1.md). One line, 1-140 characters.
-ENTRY = "Spellcheck underlined my name 214 times, then autocompleted my resignation letter with 'Nobody' and sent it before I could stop it."
+# Entry text: fix R2 switch to v07r3 — panel R2 (Gemini) rejected v07r4's
+# auto-send dramatization as unrealistic; v07r3 keeps one small-evil
+# specific action (silent replace in an already-signed contract), no send.
+# See work/panel-r2.md. One line, 1-140 characters.
+ENTRY = "Spellcheck underlined my name 214 times, then silently replaced it with 'Nobody' in the contract I had already signed."
 
 
 def main():
